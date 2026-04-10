@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Syntax Highlighted: main.c</title>
+    <style>
+        body { background-color: #282c34; color: #abb2bf; font-family: 'Consolas', 'Monaco', monospace; font-size: 14px; margin: 20px; }
+        pre { background-color: #1e2127; padding: 15px; border-radius: 8px; overflow-x: auto; line-height: 1.5; }
+        .keyword { color: #c678dd; font-weight: bold; }
+        .datatype { color: #56b6c2; }
+        .comment { color: #7f848e; font-style: italic; }
+        .preprocessor { color: #98c379; }
+        .string { color: #e5c07b; }
+        .identifier { color: #e06c75; }
+        .operator { color: #61afef; }
+    </style>
+</head>
+<body>
+    <h1 style="text-align:center;">main.c</h1>
+    <p style="color:#ffd700; font-size:16px; text-align:center; margin-top:5px;">Developed by <b>Chitambar M</b></p>
+    <pre><code>
+<span class = "preprocessor">#include "utility.h"
+</span>
+
+<span class = "datatype">int</span> main<span class="operator">(</span><span class = "datatype">int</span> argc<span class="operator">,</span> <span class = "datatype">char</span> <span class="operator">*</span>argv<span class="operator">[</span><span class="operator">]</span><span class="operator">)</span>
+<span class="operator">{</span>
+    <span class = "keyword">if</span><span class="operator">(</span>argc<span class="operator">!</span><span class="operator">=</span>2<span class="operator">)</span>
+    <span class="operator">{</span>
+        print_usage<span class="operator">(</span>argv<span class="operator">[</span>0<span class="operator">]</span><span class="operator">)</span><span class="operator">;</span>
+        <span class = "keyword">return</span> 1<span class="operator">;</span>
+    <span class="operator">}</span>
+    <span class = "datatype">char</span> <span class="operator">*</span>input_file  <span class="operator">=</span> argv<span class="operator">[</span>1<span class="operator">]</span><span class="operator">;</span>
+    <span class = "datatype">char</span> output_file<span class="operator">[</span>20<span class="operator">]</span> <span class="operator">=</span> <span class = "string">"coverted.html"</span><span class="operator">;</span>
+    source2html<span class="operator">(</span>input_file<span class="operator">,</span>output_file<span class="operator">)</span><span class="operator">;</span>
+    <span class = "keyword">return</span> 0<span class="operator">;</span>
+<span class="operator">}</span>
+    </code></pre>
+</body>
+</html>
